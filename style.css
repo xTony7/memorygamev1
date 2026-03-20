@@ -1,0 +1,143 @@
+body {
+    background: rgb(34,193,195);
+    background: linear-gradient(0deg, rgba(34,193,195,1) 0%, rgba(253,45,237,1) 100%);
+    font-family: sans-serif;
+    color: aliceblue;
+}
+
+main {
+    width: 730px;
+    margin: 100px auto 50px;
+    display: flex;
+    align-items: center;
+}
+
+.section1 {
+    background-color: rgba(255,255,255,0.2);
+    padding: 0 10px 10px 10px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* ── Botones (cartas) ── */
+button {
+    height: 100px;
+    width: 100px;
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    background-color: rgba(255,255,255,0.25);
+    border: 2px solid rgba(255,255,255,0.5);
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover:not(:disabled) {
+    cursor: pointer;
+    background-color: rgba(255,255,255,0.4);
+    transform: scale(1.05);
+}
+
+/* Carta volteada (esperando comparación) */
+button.destapada {
+    background-color: rgba(255,255,255,0.6);
+    color: #333;
+}
+
+/* Pareja encontrada — verde */
+button.acierto {
+    background-color: rgba(50, 205, 50, 0.6);
+    border-color: limegreen;
+    cursor: default;
+}
+
+/* ── Panel de estadísticas ── */
+.section2 {
+    background-color: rgba(255,255,255,0.2);
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    width: 250px;
+    height: 400px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.estadisticas {
+    border: 1px solid white;
+    height: 90px;
+    border-radius: 8px;
+    padding: 8px 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+/* Botón reiniciar */
+#btnReiniciar {
+    height: auto;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    margin-top: 8px;
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 8px;
+    border: 1px solid white;
+}
+
+#btnReiniciar:hover {
+    background-color: rgba(255,255,255,0.5);
+    transform: none;
+}
+
+/* ── Modal de fin de juego ── */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.oculto {
+    display: none;
+}
+
+.modal {
+    background: white;
+    color: #333;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    font-size: 22px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.modal button {
+    margin-top: 20px;
+    font-size: 18px;
+    height: auto;
+    width: auto;
+    padding: 10px 30px;
+    background-color: rgb(34,193,195);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+}
